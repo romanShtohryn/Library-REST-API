@@ -1,0 +1,11 @@
+flask==3.0.3
+flask-restful==0.3.10
+flasgger==0.9.7.1
+pydantic==2.10.4
+werkzeug==3.0.3
+sqlalchemy[asyncio]
+asyncpg
+fastapi
+uvicorn[standard]
+pytest
+httpx
